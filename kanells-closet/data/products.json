@@ -1,0 +1,122 @@
+[
+  {
+    "id": "local-1",
+    "name": "Boutique Midi Dress",
+    "price": 5000,
+    "category": "clothes",
+    "image": "/uploads/jpeg_19.jpg",
+    "remote": false
+  },
+  {
+    "id": "local-2",
+    "name": "Statement Heels",
+    "price": 2700,
+    "category": "shoes",
+    "image": "/uploads/jpeg_20.jpg",
+    "remote": false
+  },
+  {
+    "id": "local-3",
+    "name": "Boho Summer Dress",
+    "price": 4900,
+    "category": "clothes",
+    "image": "/uploads/90888327-cd1f-49e9-b43e-057632293401.jpg",
+    "remote": false
+  },
+  {
+    "id": "filler-1",
+    "name": "Linen Summer Dress",
+    "price": 4900,
+    "category": "clothes",
+    "image": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  },
+  {
+    "id": "filler-2",
+    "name": "Floral Day Dress",
+    "price": 2000,
+    "category": "clothes",
+    "image": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  },
+  {
+    "id": "filler-3",
+    "name": "Classic Blouse",
+    "price": 5200,
+    "category": "clothes",
+    "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  },
+  {
+    "id": "filler-4",
+    "name": "Denim Skirt",
+    "price": 4200,
+    "category": "clothes",
+    "image": "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  },
+  {
+    "id": "filler-5",
+    "name": "Ruffle Midi Dress",
+    "price": 1700,
+    "category": "clothes",
+    "image": "https://images.unsplash.com/photo-1520975954732-35dd22f475c9?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  },
+  {
+    "id": "filler-6",
+    "name": "Cotton Tee",
+    "price": 1600,
+    "category": "clothes",
+    "image": "https://images.unsplash.com/photo-1520975830471-ae4b2a3f7f54?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  },
+  {
+    "id": "filler-7",
+    "name": "Strappy Sandals",
+    "price": 2000,
+    "category": "shoes",
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15cf70489?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  },
+  {
+    "id": "filler-8",
+    "name": "Strappy Sandals",
+    "price": 2800,
+    "category": "shoes",
+    "image": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  },
+  {
+    "id": "filler-9",
+    "name": "Ankle Boots",
+    "price": 2900,
+    "category": "shoes",
+    "image": "https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  },
+  {
+    "id": "filler-10",
+    "name": "Classic Black Heels",
+    "price": 4700,
+    "category": "shoes",
+    "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  },
+  {
+    "id": "filler-11",
+    "name": "Ankle Boots",
+    "price": 5300,
+    "category": "shoes",
+    "image": "https://images.unsplash.com/photo-1543508282-6319a3e2621f?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  },
+  {
+    "id": "filler-12",
+    "name": "Crossbody Bag",
+    "price": 1600,
+    "category": "clothes",
+    "image": "https://images.unsplash.com/photo-1520975922284-9d4a6b4b0c16?q=80&w=1200&auto=format&fit=crop",
+    "remote": true
+  }
+]
